@@ -4,6 +4,8 @@ Organize your iTunes library with Playlist Plunderer 2.0, a macOS application th
 
 © 2025 All rights reserved - Playlist Plunderer 2
 
+[Website](https://playlistplunderer.com/) · [On SHY](https://s-h-y.com/#apps/playlist-plunderer) · [Instagram](https://www.instagram.com/playlistplunderer/) · [X](https://x.com/plundererapp) · [Email](mailto:playlistplunderer@s-h-y.com) · [SHY links](https://s-h-y.com/links)
+
 ## Key Points
 
 * **Two Scanning Modes**
