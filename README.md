@@ -137,3 +137,5 @@ With Playlist Plunderer 2.0, you’ll have an organized iTunes library, free of 
 
 
 ## CONTACT: PlaylistPlunderer@gmail.com
+
+[Playlist Plunderer](https://playlistplunderer.com/) · [Get a license on SHY](https://s-h-y.com/#apps/playlist-plunderer) · [More from SHY](https://s-h-y.com/links)
