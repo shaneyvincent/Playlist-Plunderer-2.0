@@ -6,6 +6,16 @@ Organize your iTunes library with Playlist Plunderer 2.0, a macOS application th
 
 [Website](https://playlistplunderer.com/) · [On SHY](https://s-h-y.com/#apps/playlist-plunderer) · [Instagram](https://www.instagram.com/playlistplunderer/) · [X](https://x.com/plundererapp) · [Email](mailto:playlistplunderer@s-h-y.com) · [SHY links](https://s-h-y.com/links)
 
+## Desktop releases and development
+
+[Release 2.5](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/releases/tag/2.5) · [Early Python prototype](Prototype.md) · [Product page source](index.html)
+
+The SHY catalog lists separate downloads for Apple Silicon, Intel Mac and Windows. The installation instructions below cover macOS.
+
+The [PyQt interface](ShazamAutoGUI.py) and [recognition worker](shazam_automation.py) document an earlier approach to sampling a track, comparing matches and writing tags with AppleScript. The later desktop workflow gives the listener two independent choices. They can adjust the number of recognition attempts and limit which fields may change. For example, a DJ can look up a missing year while keeping an existing title and artist.
+
+Use a backed-up test playlist to evaluate changes. The archived prototype can modify library records and differs from the packaged releases.
+
 ## Key Points
 
 * **Two Scanning Modes**
@@ -139,3 +149,4 @@ With Playlist Plunderer 2.0, you’ll have an organized iTunes library, free of 
 ## CONTACT: PlaylistPlunderer@gmail.com
 
 [Playlist Plunderer](https://playlistplunderer.com/) · [Get a license on SHY](https://s-h-y.com/#apps/playlist-plunderer) · [More from SHY](https://s-h-y.com/links)
+
